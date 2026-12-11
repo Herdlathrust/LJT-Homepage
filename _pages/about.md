@@ -18,7 +18,7 @@ My research focuses on natural language processing and machine learning. My rese
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology, 2024–Present
   - First-year PhD candidate at the HKUST NLP Group.
   - Supervisor: Professor Junxian He.
-  - The HKUST NLP Group is led by Professor Junxian He.
+  - The group is part of the Hong Kong University of Science and Technology, led by Professor Junxian He, and focuses on natural language processing research.
 - **B.Eng.**, Shanghai Jiao Tong University, 2020–2024
   - Graduated in June 2024.
   - Received the Zhiyuan Honor Scholarship at Shanghai Jiao Tong University.
